@@ -54,5 +54,7 @@ int main() {
 	player->printPlayerStatus();
 
 	if(player!=nullptr) delete player;
+	delete monster;
+
 	return 0;
 }
